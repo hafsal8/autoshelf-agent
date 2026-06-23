@@ -1,0 +1,12 @@
+# Secrets
+.env
+serviceAccountKey.json
+
+# Baileys session
+auth/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
